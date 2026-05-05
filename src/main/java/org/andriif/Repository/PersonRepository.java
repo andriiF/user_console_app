@@ -1,7 +1,7 @@
-package org.example.Repository;
+package org.andriif.Repository;
 
-import org.example.Models.Person;
-import org.example.Parsers.XmlParser;
+import org.andriif.Models.Person;
+import org.andriif.Parsers.XmlParser;
 
 import java.util.List;
 

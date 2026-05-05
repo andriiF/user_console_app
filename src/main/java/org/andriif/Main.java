@@ -1,6 +1,6 @@
-package org.example;
+package org.andriif;
 
-import org.example.Http.ConsoleManager;
+import org.andriif.Http.ConsoleManager;
 
 public class Main {
     static void main() {

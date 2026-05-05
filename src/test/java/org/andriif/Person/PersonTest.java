@@ -1,6 +1,6 @@
-package org.example.Person;
+package org.andriif.Person;
 
-import org.example.Models.Person;
+import org.andriif.Models.Person;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;

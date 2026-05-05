@@ -1,10 +1,10 @@
-package org.example.Http;
+package org.andriif.Http;
 
-import org.example.Http.Commands.*;
-import org.example.Http.Commands.Person.CreateCommand;
-import org.example.Http.Commands.Person.DeleteCommand;
-import org.example.Http.Commands.Person.ListCommand;
-import org.example.Http.Commands.Person.UpdateCommand;
+import org.andriif.Http.Commands.*;
+import org.andriif.Http.Commands.Person.CreateCommand;
+import org.andriif.Http.Commands.Person.DeleteCommand;
+import org.andriif.Http.Commands.Person.ListCommand;
+import org.andriif.Http.Commands.Person.UpdateCommand;
 
 import java.util.*;
 

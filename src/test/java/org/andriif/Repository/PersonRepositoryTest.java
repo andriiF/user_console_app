@@ -1,6 +1,6 @@
-package org.example.Repository;
+package org.andriif.Repository;
 
-import org.example.Models.Person;
+import org.andriif.Models.Person;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

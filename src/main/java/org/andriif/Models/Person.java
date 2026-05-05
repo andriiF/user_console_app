@@ -1,4 +1,4 @@
-package org.example.Models;
+package org.andriif.Models;
 
 import org.w3c.dom.Element;
 

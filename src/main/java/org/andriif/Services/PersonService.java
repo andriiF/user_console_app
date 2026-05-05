@@ -1,7 +1,7 @@
-package org.example.Services;
+package org.andriif.Services;
 
-import org.example.Models.Person;
-import org.example.Repository.PersonRepository;
+import org.andriif.Models.Person;
+import org.andriif.Repository.PersonRepository;
 
 import java.util.List;
 

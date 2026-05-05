@@ -1,9 +1,9 @@
-package org.example.Http.Commands.Person;
+package org.andriif.Http.Commands.Person;
 
-import org.example.Http.Commands.Command;
-import org.example.Models.Person;
-import org.example.Services.IOService;
-import org.example.Services.PersonService;
+import org.andriif.Http.Commands.Command;
+import org.andriif.Models.Person;
+import org.andriif.Services.IOService;
+import org.andriif.Services.PersonService;
 
 public class UpdateCommand implements Command {
 

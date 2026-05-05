@@ -1,4 +1,4 @@
-package org.example.Http.Commands;
+package org.andriif.Http.Commands;
 
 public interface Command {
     public void handle();

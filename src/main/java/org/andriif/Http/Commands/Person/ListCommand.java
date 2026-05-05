@@ -1,7 +1,7 @@
-package org.example.Http.Commands.Person;
+package org.andriif.Http.Commands.Person;
 
-import org.example.Http.Commands.Command;
-import org.example.Services.PersonService;
+import org.andriif.Http.Commands.Command;
+import org.andriif.Services.PersonService;
 
 public class ListCommand implements Command {
     private final PersonService personService;

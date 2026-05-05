@@ -1,4 +1,4 @@
-package org.example.Parsers;
+package org.andriif.Parsers;
 
 import org.w3c.dom.Document;
 import org.w3c.dom.Element;
